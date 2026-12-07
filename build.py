@@ -5,9 +5,9 @@ import re
 import struct
 
 root = Path(__file__).resolve().parent
-# Without the checksum a file applies to every map of that name. "start" would
-# replace id1's own, and quakespasm.pak's e1m4@958e.ent wins over a plain e1m4.
-NOT_PLAIN = {"start", "e1m4"}
+# Without the checksum a file applies to every map of that name, and this one
+# would replace id1's own start map.
+NOT_PLAIN = {"start"}
 TOKEN = re.compile(rb'\s+|//[^\n]*|([{}])|"([^"\n]*)"')
 
 
