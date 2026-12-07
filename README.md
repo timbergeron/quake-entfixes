@@ -1,6 +1,6 @@
 # Quake entity fixes
 
-Entity fixes for 88 Quake maps, packed as `entfixes.pak`: mistyped targetnames,
+Entity fixes for 88 Quake maps, packed as a `.pak`: mistyped targetnames,
 monsters and items stuck in walls, broken triggers, unreachable monsters.
 
 ## Credit
@@ -13,18 +13,37 @@ ordinary external `.ent` files, taken from `Misc/entfixes/entities/new` at commi
 The maps and their original entity data belong to their respective authors. The
 z-fighting fix in `e1m4` is by Sander van Dijk, from QuakeSpasm.
 
+## Which pak
+
+Use one, not both.
+
+| | `entfixes.pak` (recommended) | `entfixes-plain.pak` |
+|---|---|---|
+| File names | `map@crc.ent` | `map.ent` |
+| Applies to | only the exact version of the map it was made for | any map with that name |
+| Your own loose `map.ent` | ignored | wins in QSS-M |
+| Maps | 88 | 86 |
+
+`entfixes-plain.pak` is for people who keep their own `.ent` files. It has no
+checksum to go by, so a different map or version with the same name gets the wrong
+entities and may not work. It leaves out `start`, which would replace the one in
+`id1`, and `e1m4`, where the file in `quakespasm.pak` wins.
+
+Your own file wins when it is loose in the `maps` folder next to the pak. Engines
+that search paks before loose files will use the pak's copy instead.
+
 ## Install
 
-Put `entfixes.pak` in the folder that holds the maps: `id1` for maps in `id1`, or
+Put the pak in the folder that holds the maps: `id1` for maps in `id1`, or
 the mod's folder for maps in a mod. A copy in `id1` does not affect maps in a mod
 folder. QSS-M loads a pak of any name. For an engine that only loads numbered
 paks, rename it to the next free `pakN.pak`.
 
-The engine must support `map@crc.ent` files. A fix loads only if the map's name
-and entity checksum both match, so other versions of a map are left alone.
+The engine must support external `.ent` files, including `map@crc.ent` names for
+`entfixes.pak`.
 `external_ents 0` turns external entity files off.
 
-A fix here takes priority over a plain `map.ent` of your own. Some fixes remove
+Some fixes remove
 monsters that can't be reached, which changes kill totals (`e2m4` has four fewer
 scrags), so leave the pak out for speedruns.
 
@@ -38,7 +57,7 @@ scrags), so leave the pak out for speedruns.
 
     python3 build.py
 
-This checks the syntax of every file in `maps/` and writes `entfixes.pak`.
+This checks the syntax of every file in `maps/` and writes both paks.
 
 ## License
 

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Check the .ent files and pack them: python3 build.py [output.pak]"""
+"""Check the .ent files and build both paks next to this script."""
 from pathlib import Path
 import re
 import struct
-import sys
 
 root = Path(__file__).resolve().parent
-output = Path(sys.argv[1]) if len(sys.argv) > 1 else root / "entfixes.pak"
+# Without the checksum a file applies to every map of that name. "start" would
+# replace id1's own, and quakespasm.pak's e1m4@958e.ent wins over a plain e1m4.
+NOT_PLAIN = {"start", "e1m4"}
 TOKEN = re.compile(rb'\s+|//[^\n]*|([{}])|"([^"\n]*)"')
 
 
@@ -34,15 +35,28 @@ def check(name, data):
         fail("missing closing brace")
 
 
-body, directory = bytearray(), bytearray()
-files = sorted((root / "maps").glob("*.ent"))
-for path in files:
+def pack(output, entries):
+    body, directory = bytearray(), bytearray()
+    for name, data in entries:
+        directory += struct.pack("<56sii", name.encode(), 12 + len(body), len(data))
+        body += data
+    output.write_bytes(struct.pack("<4sii", b"PACK", 12 + len(body), len(directory)) + body + directory)
+    print(f"{output.name}: {len(entries)} files, {output.stat().st_size} bytes")
+
+
+exact, plain = [], []
+for path in sorted((root / "maps").glob("*.ent")):
     name = f"maps/{path.name}"
     if not re.fullmatch(r"maps/[a-z0-9_]+@[0-9a-f]{4}\.ent", name) or len(name) > 55:
         raise SystemExit(f"{name}: expected maps/<map>@<crc>.ent, at most 55 characters")
     data = path.read_bytes().rstrip(b"\0")
     check(name, data)
-    directory += struct.pack("<56sii", name.encode(), 12 + len(body), len(data))
-    body += data
-output.write_bytes(struct.pack("<4sii", b"PACK", 12 + len(body), len(directory)) + body + directory)
-print(f"{output}: {len(files)} files, {output.stat().st_size} bytes")
+    exact.append((name, data))
+    mapname = path.name.split("@")[0]
+    if mapname not in NOT_PLAIN:
+        plain.append((f"maps/{mapname}.ent", data))
+if len(dict(plain)) != len(plain):
+    raise SystemExit("two versions of a map need the same plain name; add it to NOT_PLAIN")
+
+pack(root / "entfixes.pak", exact)
+pack(root / "entfixes-plain.pak", plain)
