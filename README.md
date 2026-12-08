@@ -359,6 +359,20 @@ quakespasm-exp fixes are from its commit messages.
 
 This checks the syntax of every file in `maps/` and writes both paks.
 
+## Finding more z-fighting
+
+    python3 find_zfight.py path/to/id1
+    python3 find_zfight.py path/to/id1 --map dm2 --csv out.csv
+
+This reads the maps in a game folder, loose or in a `.pak`, and lists doors, lifts,
+trains and other brush entities that overlap a wall or each other where they come
+to rest. It uses your external `.ent` files unless you add `--no-ents`.
+
+It reports more than you can see in the game, so check each result before fixing
+it. Most results end with a `setpos` command that takes you to the spot in QSS-M
+with `deathmatch 0`; you may have to open the door first. Rotating entities and
+flicker that only shows during movement are not checked.
+
 ## License
 
 quakespasm-exp is distributed under the GPL, version 2 or later; see `LICENSE.txt`.
