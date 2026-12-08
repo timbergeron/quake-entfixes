@@ -5,9 +5,9 @@ import re
 import struct
 
 root = Path(__file__).resolve().parent
-# Without the checksum a file applies to every map of that name, and this one
-# would replace id1's own start map.
-NOT_PLAIN = {"start"}
+# Without the checksum a file applies to every map of that name. This start would
+# replace id1's own, and a map with two versions can only have one plain file.
+NOT_PLAIN = {"start@015f", "dm2@b7cd"}
 TOKEN = re.compile(rb'\s+|//[^\n]*|([{}])|"([^"\n]*)"')
 
 
@@ -53,7 +53,7 @@ for path in sorted((root / "maps").glob("*.ent")):
     check(name, data)
     exact.append((name, data))
     mapname = path.name.split("@")[0]
-    if mapname not in NOT_PLAIN:
+    if path.stem not in NOT_PLAIN:
         plain.append((f"maps/{mapname}.ent", data))
 if len(dict(plain)) != len(plain):
     raise SystemExit("two versions of a map need the same plain name; add it to NOT_PLAIN")

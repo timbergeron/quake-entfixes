@@ -1,0 +1,445 @@
+{
+"classname" "worldspawn"
+"wad" "c:\quake\tex\quake101.wad"
+"message" "X Arena"
+}
+{
+"classname" "func_illusionary"
+"speed" "100"
+"sounds" "1"
+"wait" "4"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"model" "*1"
+}
+{
+"classname" "info_player_start"
+"angle" "52"
+"origin" "-528 -688 -32"
+}
+{
+"classname" "light"
+"origin" "-804 0 64"
+}
+{
+"classname" "light"
+"origin" "837 -74 64"
+}
+{
+"classname" "light"
+"origin" "207 779 64"
+}
+{
+"classname" "light"
+"origin" "-273 -738 64"
+}
+{
+"classname" "light"
+"origin" "622 -522 64"
+}
+{
+"classname" "light"
+"origin" "-646 555 64"
+}
+{
+"classname" "trigger_push"
+"angle" "-1"
+"speed" "100"
+"sounds" "1"
+"wait" "1"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*2"
+}
+{
+"classname" "trigger_push"
+"angle" "89"
+"speed" "800"
+"sounds" "1"
+"wait" "1"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*3"
+}
+{
+"classname" "func_button"
+"angle" "-2"
+"speed" "100"
+"sounds" "1"
+"wait" "0.05"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"target" "platshoot"
+"delay" "0"
+"model" "*4"
+}
+{
+"classname" "trap_spikeshooter"
+"angle" "306"
+"targetname" "platshoot"
+"origin" "380 578 192"
+}
+{
+"classname" "trap_spikeshooter"
+"angle" "307"
+"targetname" "platshoot"
+"origin" "412 600 194"
+}
+{
+"classname" "trap_spikeshooter"
+"angle" "306"
+"targetname" "platshoot"
+"origin" "440 617 194"
+}
+{
+"classname" "trap_spikeshooter"
+"angle" "171"
+"targetname" "platshoot"
+"origin" "478 585 194"
+}
+{
+"classname" "trap_spikeshooter"
+"angle" "272"
+"targetname" "platshoot"
+"origin" "538 502 194"
+}
+{
+"classname" "trap_spikeshooter"
+"angle" "285"
+"targetname" "platshoot"
+"origin" "591 430 194"
+}
+{
+"classname" "trap_spikeshooter"
+"angle" "148"
+"targetname" "platshoot"
+"origin" "653 346 194"
+}
+{
+"classname" "trap_spikeshooter"
+"angle" "151"
+"targetname" "platshoot"
+"origin" "706 270 194"
+}
+{
+"classname" "trigger_teleport"
+"speed" "100"
+"sounds" "1"
+"wait" "4"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"target" "tele2"
+"model" "*5"
+}
+{
+"classname" "trigger_teleport"
+"speed" "100"
+"sounds" "1"
+"wait" "4"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"target" "tele1"
+"model" "*6"
+}
+{
+"classname" "info_teleport_destination"
+"angle" "155"
+"targetname" "tele2"
+"origin" "408 -570 -154"
+}
+{
+"classname" "info_teleport_destination"
+"targetname" "tele1"
+"origin" "-689 127 -146"
+}
+{
+"classname" "trigger_push"
+"angle" "-1"
+"speed" "90"
+"sounds" "1"
+"wait" "0"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*7"
+}
+{
+"classname" "trigger_push"
+"angle" "181"
+"speed" "80"
+"sounds" "1"
+"wait" "0"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*8"
+}
+{
+"classname" "trigger_push"
+"angle" "86"
+"speed" "150"
+"sounds" "1"
+"wait" "0"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*9"
+}
+{
+"classname" "trigger_push"
+"angle" "-1"
+"speed" "80"
+"sounds" "1"
+"wait" "0"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*10"
+}
+{
+"classname" "light"
+"origin" "-508 -302 -63"
+}
+{
+"classname" "light"
+"light" "400"
+"style" "0"
+"origin" "0 -657 -65"
+}
+{
+"classname" "light"
+"origin" "-343 532 -96"
+}
+{
+"classname" "light"
+"origin" "-455 297 -46"
+}
+{
+"classname" "light"
+"light" "900"
+"style" "0"
+"origin" "4 -4 152"
+}
+{
+"classname" "trigger_push"
+"angle" "-1"
+"speed" "100"
+"sounds" "1"
+"wait" "0"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*11"
+}
+{
+"classname" "func_door"
+"speed" "1000"
+"sounds" "0"
+"wait" "1"
+"lip" "-32"
+"dmg" "0"
+"health" "0"
+"targetname" "trapdoor"
+"model" "*12"
+"origin" "0 0 -0.125" // added to prevent z-fighting
+}
+{
+"classname" "trigger_multiple"
+"speed" "100"
+"sounds" "0"
+"wait" "0"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"target" "trapdoor"
+"style" "32"
+"delay" "0"
+"model" "*13"
+}
+{
+"classname" "func_door"
+"angle" "-1"
+"targetname" "plat"
+"speed" "100"
+"sounds" "1"
+"wait" "2"
+"lip" "-128"
+"dmg" "0"
+"health" "0"
+"model" "*14"
+}
+{
+"classname" "trigger_multiple"
+"speed" "100"
+"sounds" "0"
+"wait" "4"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"target" "plat"
+"style" "32"
+"delay" "1"
+"model" "*15"
+}
+{
+"classname" "info_teleport_destination"
+"angle" "180"
+"light" "200"
+"style" "0"
+"targetname" "start1"
+"origin" "321 -1 -289"
+}
+{
+"classname" "info_teleport_destination"
+"targetname" "start2"
+"origin" "52 393 -124"
+}
+{
+"classname" "trigger_push"
+"angle" "87"
+"speed" "100"
+"sounds" "1"
+"wait" "0"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*16"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "-823 74 -51"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "288 766 -46"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "840 -178 -69"
+}
+{
+"classname" "light"
+"origin" "-1 -847 -66"
+}
+{
+"classname" "func_illusionary"
+"speed" "100"
+"sounds" "1"
+"wait" "4"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"model" "*17"
+}
+{
+"classname" "trigger_push"
+"angle" "273"
+"speed" "100"
+"sounds" "1"
+"wait" "0"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*18"
+}
+{
+"classname" "trigger_push"
+"angle" "-1"
+"speed" "100"
+"sounds" "1"
+"wait" "0"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*19"
+}
+{
+"classname" "light"
+"origin" "7 853 -67"
+}
+{
+"classname" "trigger_push"
+"angle" "358"
+"speed" "100"
+"sounds" "1"
+"wait" "0"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*20"
+}
+{
+"classname" "trigger_push"
+"angle" "-1"
+"speed" "100"
+"sounds" "1"
+"wait" "0"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*21"
+}
+{
+"classname" "light"
+"origin" "-815 30 -66"
+}
+{
+"classname" "trigger_push"
+"angle" "180"
+"speed" "100"
+"sounds" "1"
+"wait" "0"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*22"
+}
+{
+"classname" "trigger_push"
+"angle" "-1"
+"speed" "100"
+"sounds" "1"
+"wait" "0"
+"lip" "0"
+"dmg" "0"
+"health" "0"
+"style" "32"
+"delay" "0"
+"model" "*23"
+}
+{
+"classname" "light"
+"origin" "842 -32 -66"
+}

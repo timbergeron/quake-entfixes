@@ -1,0 +1,369 @@
+{
+"classname" "worldspawn"
+"worldtype" "2"
+"message" "Lexicon Devil\n"
+"sounds" "3"
+"wad" "c:\worldcraft\textures.wad;c:\worldcraft\wads\ikbase.wad"
+}
+{
+"classname" "trigger_push"
+"angle" "-1"
+"speed" "100"
+"model" "*1"
+}
+{
+"classname" "func_button"
+"angle" "-2"
+"wait" "1"
+"sounds" "3"
+"speed" "100"
+"target" "door"
+"delay" "0"
+"lip" "4"
+"model" "*2"
+}
+{
+"classname" "func_door"
+"angle" "-1"
+"spawnflags" "32"
+"targetname" "door"
+"wait" "-1"
+"dmg" "0"
+"sounds" "2"
+"health" "0"
+"speed" "150"
+"lip" "15" // changed to prevent z-fighting (was "16")
+"model" "*3"
+}
+{
+"classname" "trigger_push"
+"angle" "-1"
+"speed" "100"
+"model" "*4"
+}
+{
+"classname" "func_button"
+"angle" "-2"
+"wait" "1"
+"sounds" "3"
+"speed" "100"
+"target" "door"
+"delay" "0"
+"lip" "4"
+"model" "*5"
+}
+{
+"classname" "info_player_start"
+"origin" "368 48 -32"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "24 -232 312"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "24 -184 312"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "24 -136 312"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "24 -80 312"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "24 -24 312"
+}
+{
+"classname" "info_player_deathmatch"
+"angle" "180"
+"origin" "480 -24 312"
+}
+{
+"classname" "info_player_deathmatch"
+"angle" "180"
+"origin" "480 -80 312"
+}
+{
+"classname" "info_player_deathmatch"
+"angle" "180"
+"origin" "480 -136 312"
+}
+{
+"classname" "info_player_deathmatch"
+"angle" "180"
+"origin" "480 -184 312"
+}
+{
+"classname" "info_player_deathmatch"
+"angle" "180"
+"origin" "480 -232 312"
+}
+{
+"classname" "light"
+"light" "50"
+"delay" "2"
+"origin" "-120 -224 0"
+}
+{
+"classname" "light"
+"light" "50"
+"delay" "2"
+"origin" "-120 -32 0"
+}
+{
+"classname" "light"
+"light" "75"
+"delay" "2"
+"style" "0"
+"origin" "16 -128 -80"
+}
+{
+"classname" "light"
+"light" "60"
+"delay" "2"
+"origin" "-56 -432 -56"
+}
+{
+"classname" "func_illusionary"
+"model" "*6"
+}
+{
+"classname" "light"
+"delay" "2"
+"light" "175"
+"origin" "544 -128 160"
+}
+{
+"classname" "light"
+"light" "60"
+"delay" "2"
+"origin" "568 184 -56"
+}
+{
+"classname" "func_illusionary"
+"model" "*7"
+}
+{
+"classname" "light"
+"light" "75"
+"delay" "2"
+"origin" "496 -128 -80"
+}
+{
+"classname" "light"
+"light" "100"
+"delay" "2"
+"origin" "624 -496 8"
+}
+{
+"classname" "light"
+"light" "100"
+"delay" "2"
+"origin" "-112 240 8"
+}
+{
+"classname" "light"
+"delay" "2"
+"light" "175"
+"origin" "-32 -128 160"
+}
+{
+"classname" "light"
+"light" "50"
+"style" "0"
+"delay" "2"
+"origin" "128 176 160"
+}
+{
+"classname" "light"
+"light" "50"
+"style" "0"
+"delay" "2"
+"origin" "384 176 160"
+}
+{
+"classname" "light"
+"light" "50"
+"delay" "2"
+"origin" "384 -432 160"
+}
+{
+"classname" "light"
+"light" "50"
+"delay" "2"
+"origin" "128 -432 160"
+}
+{
+"classname" "light"
+"light" "50"
+"delay" "2"
+"origin" "632 -224 0"
+}
+{
+"classname" "light"
+"light" "50"
+"delay" "2"
+"origin" "632 -32 0"
+}
+{
+"classname" "light"
+"light" "75"
+"delay" "2"
+"origin" "256 -352 -80"
+}
+{
+"classname" "light"
+"light" "100"
+"delay" "2"
+"origin" "256 -512 64"
+}
+{
+"classname" "light"
+"light" "100"
+"delay" "2"
+"origin" "256 256 64"
+}
+{
+"classname" "light"
+"light" "25"
+"delay" "2"
+"origin" "416 -520 24"
+}
+{
+"classname" "light"
+"light" "25"
+"delay" "2"
+"origin" "96 -520 24"
+}
+{
+"classname" "light"
+"light" "25"
+"delay" "2"
+"origin" "96 264 24"
+}
+{
+"classname" "light"
+"light" "25"
+"delay" "2"
+"origin" "416 264 24"
+}
+{
+"classname" "light"
+"light" "75"
+"delay" "2"
+"style" "0"
+"origin" "256 112 -80"
+}
+{
+"classname" "light"
+"delay" "2"
+"light" "175"
+"origin" "0 -128 320"
+}
+{
+"classname" "light"
+"delay" "2"
+"light" "175"
+"origin" "520 -128 320"
+}
+{
+"classname" "light"
+"delay" "2"
+"light" "175"
+"origin" "256 128 320"
+}
+{
+"classname" "light"
+"delay" "2"
+"light" "175"
+"origin" "256 -384 320"
+}
+{
+"classname" "info_teleport_destination"
+"angle" "225"
+"targetname" "spawn"
+"origin" "176 -208 -64"
+}
+{
+"classname" "info_teleport_destination"
+"angle" "306"
+"targetname" "spawn"
+"origin" "336 -208 -64"
+}
+{
+"classname" "info_teleport_destination"
+"angle" "137"
+"targetname" "spawn"
+"origin" "176 -48 -64"
+}
+{
+"classname" "info_teleport_destination"
+"angle" "48"
+"targetname" "spawn"
+"origin" "336 -48 -64"
+}
+{
+"classname" "light"
+"light" "200"
+"style" "0"
+"origin" "336 -152 -192"
+}
+{
+"classname" "light"
+"light" "200"
+"origin" "336 -104 -192"
+}
+{
+"classname" "light"
+"light" "200"
+"style" "0"
+"origin" "176 -104 -192"
+}
+{
+"classname" "light"
+"light" "200"
+"origin" "232 -208 -192"
+}
+{
+"classname" "light"
+"light" "200"
+"origin" "280 -208 -192"
+}
+{
+"classname" "light"
+"light" "200"
+"origin" "232 -48 -192"
+}
+{
+"classname" "light"
+"light" "200"
+"origin" "280 -48 -192"
+}
+{
+"classname" "light"
+"light" "200"
+"origin" "176 -152 -192"
+}
+{
+"classname" "light"
+"light" "200"
+"origin" "408 -128 -192"
+}
+{
+"classname" "light"
+"light" "200"
+"origin" "104 -128 -192"
+}
+{
+"classname" "light"
+"light" "200"
+"origin" "256 -280 -192"
+}
+{
+"classname" "light"
+"light" "200"
+"origin" "256 24 -192"
+}

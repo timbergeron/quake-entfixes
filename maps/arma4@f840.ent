@@ -1,0 +1,322 @@
+{
+"angle" "90"
+"message" "Armageddon 4"
+"classname" "worldspawn"
+"wad" "c:\anwend\quest\qbsp\gfx\rogue.wad"
+}
+{
+"angle" "90"
+"origin" "192 -664 248"
+"classname" "info_player_start"
+}
+{
+"wait" "0.5"
+"classname" "light"
+"origin" "394 -18 200"
+"light" "260"
+}
+{
+"light" "300"
+"origin" "-342 -194 344"
+"classname" "light"
+"wait" "0.5"
+}
+{
+"wait" "0.5"
+"classname" "light"
+"origin" "-6 -354 200"
+"light" "260"
+}
+{
+"wait" "0.5"
+"classname" "light"
+"origin" "402 -730 312"
+"light" "250"
+}
+{
+"light" "300"
+"origin" "682 134 344"
+"classname" "light"
+"wait" "0.5"
+}
+{
+"wait" "0.75"
+"light" "240"
+"origin" "-60 -980 288"
+"classname" "light_flame_small_yellow"
+}
+{
+"wait" "0.5"
+"classname" "light"
+"origin" "730 -186 344"
+"light" "300"
+}
+{
+"wait" "0.5"
+"classname" "light"
+"origin" "378 350 344"
+"light" "300"
+}
+{
+"light" "250"
+"origin" "378 -874 384"
+"classname" "light"
+"wait" "0.5"
+}
+{
+"light" "300"
+"origin" "682 -514 344"
+"classname" "light"
+"wait" "0.5"
+}
+{
+"light" "300"
+"origin" "26 350 344"
+"classname" "light"
+"wait" "0.5"
+}
+{
+"wait" "0.5"
+"classname" "light"
+"origin" "-294 142 344"
+"light" "300"
+}
+{
+"wait" "0.5"
+"classname" "light"
+"origin" "-294 -522 344"
+"light" "300"
+}
+{
+"light" "250"
+"origin" "-22 -730 312"
+"classname" "light"
+"wait" "0.5"
+}
+{
+"wait" "0.5"
+"classname" "light"
+"origin" "10 -858 384"
+"light" "250"
+}
+{
+"light" "260"
+"origin" "378 -354 200"
+"classname" "light"
+"wait" "0.5"
+}
+{
+"light" "260"
+"origin" "10 -18 200"
+"classname" "light"
+"wait" "0.5"
+}
+{
+"light" "180"
+"origin" "114 -682 424"
+"classname" "light"
+"wait" "0.5"
+}
+{
+"wait" "0.5"
+"classname" "light"
+"origin" "114 -826 424"
+"light" "180"
+}
+{
+"wait" "0.5"
+"classname" "light"
+"origin" "266 -682 424"
+"light" "180"
+}
+{
+"light" "180"
+"origin" "266 -826 424"
+"classname" "light"
+"wait" "0.5"
+}
+{
+"wait" "0.5"
+"classname" "light"
+"origin" "194 -666 384"
+"light" "100"
+}
+{
+"wait" "0.75"
+"classname" "light"
+"origin" "-28 -1004 248"
+"light" "80"
+}
+{
+"wait" "0.75"
+"light" "80"
+"origin" "-28 -956 248"
+"classname" "light"
+}
+{
+"classname" "light_flame_small_yellow"
+"origin" "436 -980 288"
+"light" "240"
+"wait" "0.75"
+}
+{
+"wait" "0.75"
+"light" "80"
+"origin" "412 -956 248"
+"classname" "light"
+}
+{
+"wait" "0.75"
+"classname" "light"
+"origin" "412 -1004 248"
+"light" "80"
+}
+{
+"light" "220"
+"origin" "194 -962 312"
+"classname" "light"
+"wait" "0.5"
+}
+{
+"classname" "light"
+"origin" "186 -802 312"
+"light" "150"
+}
+{
+"speed" "50"
+"sounds" "3"
+"angle" "-1"
+"classname" "func_door"
+"wait" "1.75"
+"lip" "65" // changed to prevent z-fighting (was "64")
+"targetname" "grate"
+"model" "*1"
+}
+{
+"classname" "trigger_multiple"
+"target" "grate"
+"wait" "1"
+"model" "*2"
+}
+{
+"light" "150"
+"origin" "84 448 172"
+"classname" "light_torch_small_walltorch"
+"wait" "0.75"
+}
+{
+"wait" "0.75"
+"classname" "light_torch_small_walltorch"
+"origin" "308 448 172"
+"light" "150"
+}
+{
+"wait" "0.75"
+"classname" "light_torch_small_walltorch"
+"origin" "44 824 172"
+"light" "150"
+}
+{
+"light" "150"
+"origin" "340 824 172"
+"classname" "light_torch_small_walltorch"
+"wait" "0.75"
+}
+{
+"light" "150"
+"origin" "52 656 172"
+"classname" "light_torch_small_walltorch"
+"wait" "0.75"
+}
+{
+"wait" "0.75"
+"classname" "light_torch_small_walltorch"
+"origin" "348 656 172"
+"light" "150"
+}
+{
+"wait" "0.25"
+"classname" "light"
+"origin" "186 302 184"
+"light" "100"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "88 -1040 312"
+"angle" "90"
+}
+{
+"angle" "0"
+"origin" "88 -920 312"
+"classname" "info_player_deathmatch"
+}
+{
+"angle" "90"
+"origin" "188 -1040 312"
+"classname" "info_player_deathmatch"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "296 -920 312"
+"angle" "180"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "296 -1040 312"
+"angle" "90"
+}
+{
+"targetname" "start1"
+"classname" "info_teleport_destination"
+"origin" "136 448 120"
+"angle" "270"
+}
+{
+"angle" "270"
+"origin" "248 448 120"
+"classname" "info_teleport_destination"
+"targetname" "start1"
+}
+{
+"light" "100"
+"origin" "426 -42 232"
+"classname" "light"
+}
+{
+"classname" "light"
+"origin" "-22 -362 232"
+"light" "100"
+}
+{
+"lip" "-2"
+"speed" "40"
+"wait" "11"
+"targetname" "saeulen"
+"classname" "func_door"
+"angle" "-2"
+"spawnflags" "1"
+"model" "*3"
+}
+{
+"wait" "11"
+"lip" "-2"
+"speed" "40"
+"targetname" "saeulen"
+"classname" "func_door"
+"angle" "-2"
+"spawnflags" "1"
+"model" "*4"
+}
+{
+"target" "saeulenrelay"
+"wait" "8"
+"classname" "trigger_multiple"
+"model" "*5"
+}
+{
+"classname" "trigger_relay"
+"target" "saeulen"
+"targetname" "saeulenrelay"
+"delay" "5"
+"model" "*6"
+}

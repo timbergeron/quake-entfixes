@@ -1,8 +1,8 @@
 # Quake entity fixes
 
-Entity fixes for 93 Quake maps, packed as a `.pak`: mistyped targetnames,
+Entity fixes for 106 Quake maps, packed as a `.pak`: mistyped targetnames,
 monsters and items stuck in walls, broken triggers, unreachable monsters, and
-z-fighting in the id maps.
+z-fighting (surfaces that flicker where a door or lift overlaps a wall).
 
 ## Credit
 
@@ -15,6 +15,11 @@ The z-fighting fixes in `e1m1`, `e1m2`, `e1m4`, `e2m2`, `e2m3` and `e2m7` are by
 Sander van Dijk, from the `quakespasm.pak` that ships with
 [QuakeSpasm](https://sourceforge.net/projects/quakespasm/).
 
+The z-fighting fixes in `arma4`, `ctf2m8`, `dm2`, `dm2_nq`, `e1m3`, `e2m1`, `e4m3`,
+`e4m8`, `experimental_rc`, `kashmirdm2`, `pocket_bf`, `rayexpo3` and `xarena3` are
+new here. Each changed line is marked with a comment. `dm2` has two files, for the
+id version and for a relit one.
+
 The maps and their original entity data belong to their respective authors.
 
 ## Which pak
@@ -26,7 +31,7 @@ Use one, not both.
 | File names | `map@crc.ent` | `map.ent` |
 | Applies to | only the exact version of the map it was made for | any map with that name |
 | Your own loose `map.ent` | ignored | wins in QSS-M |
-| Maps | 93 | 92 |
+| Maps | 106 | 105 |
 
 `entfixes-plain.pak` is for people who keep their own `.ent` files. It has no
 checksum to go by, so a different map or version with the same name gets the wrong
@@ -34,7 +39,7 @@ entities and may not work. It leaves out `start`, which would replace the one in
 `id1`.
 
 If your engine ships `quakespasm.pak`, as QSS-M does, its `map@crc.ent` files for
-the six maps listed under Credit win over any plain `map.ent`, yours included.
+the six van Dijk maps listed under Credit win over any plain `map.ent`, yours too.
 For `e1m4` that means only `entfixes.pak` adds the quakespasm-exp fix.
 
 Your own file wins when it is loose in the `maps` folder next to the pak. Engines
